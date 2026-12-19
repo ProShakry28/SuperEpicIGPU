@@ -33,3 +33,5 @@ Lightweight Iris/OptiFine shader pack for Minecraft Java, designed for iGPUs.
 ### Nether (POTATO)
 ![Nether 1](screenshots/nether-1-potato.png)
 ![Nether 2](screenshots/nether-2-potato.png)
+
+## License — GPL-3.0. Free to use and modify; keep credit and derivatives open-source.
